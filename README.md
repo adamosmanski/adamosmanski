@@ -2,7 +2,7 @@
 
 .NET developer from Warsaw, building desktop, web and mobile applications since 2021.
 
-- 💼 Desktop and web apps in **C# / .NET**: WPF, Blazor, ASP.NET MVC / Web API, Entity Framework, SQL Server
+- 💼 Desktop and web apps in **C# / .NET**: WPF, Blazor, ASP.NET MVC / Web API
 - 🏢 Running my own software business, **TechWave Solutions**
 - 🌱 Currently exploring computer vision and on-device AI in .NET (OpenCV, ONNX Runtime)
 
