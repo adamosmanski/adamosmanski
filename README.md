@@ -1,6 +1,6 @@
 # Hi, I'm Adam 👋
 
-.NET / C# developer from Warsaw, building desktop, web and mobile applications since 2021.
+.NET developer from Warsaw, building desktop, web and mobile applications since 2021.
 
 - 💼 Desktop and web apps in **C# / .NET**: WPF, Blazor, ASP.NET MVC / Web API, Entity Framework, SQL Server
 - 🏢 Running my own software business, **TechWave Solutions**
