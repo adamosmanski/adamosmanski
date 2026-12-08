@@ -4,7 +4,6 @@
 
 - 💼 Desktop and web apps in **C# / .NET**: WPF, Blazor, ASP.NET MVC / Web API
 - 🏢 Running my own software business, **TechWave Solutions**
-- 🌱 Currently exploring computer vision and on-device AI in .NET (OpenCV, ONNX Runtime)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Adam%20Osma%C5%84ski-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-osma%C5%84ski-7738b4202/)
 
